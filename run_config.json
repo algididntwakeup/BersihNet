@@ -1,0 +1,24 @@
+{
+  "base_url": "https://api.nusagate.com/v1",
+  "api_key": "nsk_VItcqo7qAlrgNI84BfaCGNK2ZLedKSsR",
+  "model": "deepseek-v4.1-flash-uncensored",
+  "OPENAI_BASE_URL": "https://api.nusagate.com/v1",
+  "OPENAI_API_KEY": "nsk_VItcqo7qAlrgNI84BfaCGNK2ZLedKSsR",
+  "LLM_MODEL_NAME": "deepseek-v4.1-flash-uncensored",
+  "concurrency": 4,
+  "sources": {
+    "urlscan": true,
+    "search": false,
+    "crt_sh": false,
+    "google_cse": false,
+    "targets": true
+  },
+  "options": {
+    "keep_paths": true,
+    "trustpositif": true,
+    "revalidate": false,
+    "cloak_probe": true,
+    "deep_crawl": true,
+    "max_checks": 5
+  }
+}

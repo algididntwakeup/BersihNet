@@ -1,0 +1,13 @@
+.env
+*.db
+*.db-wal
+*.db-shm
+__pycache__/
+evidence_screenshots/
+valid_results.json
+triage_dashboard.html
+*.csv
+engine_run.log
+*.log
+submitted_urls.json
+.env
